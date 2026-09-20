@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/icon.svg" width="96" height="96" alt="MIDI WLED icon">
+  <img src="docs/icon.svg" width="256" height="256" alt="MIDI WLED icon">
 </p>
 
 # MIDI WLED - Piano LED Visualizer
